@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained. `Shuttle.Reflection` will receive no further updates; the last version is `21.0.1`. There is no replacement package; the Shuttle packages that used it now contain the little that they need. Issues and pull requests are no longer accepted.
+
 # Shuttle.Core.Reflection
 
 Provides various methods to facilitate reflection handling.
